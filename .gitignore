@@ -1,0 +1,69 @@
+###############################
+# PROJECT ZF - Unity GitIgnore
+###############################
+
+# ==========================
+# Unity (carpetas generadas)
+# ==========================
+
+unity/[Ll]ibrary/
+unity/[Tt]emp/
+unity/[Oo]bj/
+unity/[Bb]uild/
+unity/[Bb]uilds/
+unity/[Ll]ogs/
+unity/[Mm]emoryCaptures/
+unity/[Uu]ser[Ss]ettings/
+
+# ==========================
+# Visual Studio
+# ==========================
+
+.vs/
+.vscode/
+
+# Rider
+.idea/
+
+# ==========================
+# Sistema Operativo
+# ==========================
+
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ==========================
+# Archivos temporales
+# ==========================
+
+*.tmp
+*.temp
+
+# ==========================
+# Archivos generados por Unity
+# ==========================
+
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+
+###############################
+# Visual Studio Solution
+###############################
+
+unity/*.sln
+unity/*.slnx
+unity/*.csproj
+
+###############################
+# IDE
+###############################
+
+unity/.vs/
+unity/.vscode/
